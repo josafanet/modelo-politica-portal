@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+
+*.log
+vite.out.log
+vite.err.log
+
+.env
+.env.local
+.env.*.local
+
+coverage/
